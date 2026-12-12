@@ -13,6 +13,9 @@ CEO (sen) → Claude CTO (reja) → Codex, Claude Review, Copilot, Gemini, Marke
 - Parol bilan himoya (OFFICE_PASSWORD)
 - API kaliti yo'q agentlar demo rejimda ishlaydi
 
+## Sayt
+Vercel: https://vercel.com/asror571s-projects/ai-office
+
 ## Ishga tushirish
 ```bash
 npm install
